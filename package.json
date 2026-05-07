@@ -1,0 +1,23 @@
+{
+  "name": "openai-compatible-provider-migration-ci-kit",
+  "version": "0.1.0",
+  "description": "Offline CI checks for OpenAI-compatible provider migrations, base_url changes, route support, and rollback readiness.",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "provider-migration-ci": "scripts/check.js"
+  },
+  "scripts": {
+    "check": "node scripts/check.js --current fixtures/current-provider.json --target fixtures/target-provider.passing.json --policy fixtures/migration-policy.json",
+    "demo": "node scripts/check.js --current fixtures/current-provider.json --target fixtures/target-provider.passing.json --policy fixtures/migration-policy.json --format text"
+  },
+  "keywords": [
+    "openai-compatible",
+    "ai-gateway",
+    "provider-migration",
+    "base-url",
+    "ci",
+    "llm-router"
+  ],
+  "license": "MIT"
+}

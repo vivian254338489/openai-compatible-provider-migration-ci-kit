@@ -1,0 +1,26 @@
+{
+  "requiredRoutes": [
+    "models",
+    "chatCompletions",
+    "embeddings"
+  ],
+  "requiredSupport": [
+    "streaming",
+    "jsonMode",
+    "toolCalls"
+  ],
+  "requiredModelAliases": [
+    "defaultChat",
+    "cheapChat",
+    "embedding"
+  ],
+  "requiredRollbackFields": [
+    "baseUrlEnvReady",
+    "apiKeyEnvReady",
+    "previousConfigSaved",
+    "owner"
+  ],
+  "warnOnSdkEnvChange": true,
+  "warnOnEmbeddingDimensionChange": true,
+  "trackedCta": "https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=openai_compatible_provider_migration_ci_kit&utm_content=cli_report"
+}

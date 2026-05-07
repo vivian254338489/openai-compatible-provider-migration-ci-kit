@@ -1,0 +1,39 @@
+{
+  "providerName": "incumbent-compatible-provider",
+  "baseUrl": "https://api.current.example/v1",
+  "sdk": {
+    "baseUrlEnv": "OPENAI_BASE_URL",
+    "apiKeyEnv": "OPENAI_API_KEY"
+  },
+  "routes": {
+    "models": true,
+    "chatCompletions": true,
+    "responses": false,
+    "embeddings": true,
+    "images": false
+  },
+  "support": {
+    "streaming": true,
+    "jsonMode": true,
+    "structuredOutputs": false,
+    "toolCalls": true,
+    "parallelToolCalls": false
+  },
+  "modelAliases": {
+    "defaultChat": "current-large",
+    "cheapChat": "current-small",
+    "embedding": "current-embed"
+  },
+  "embedding": {
+    "dimensions": 1536
+  },
+  "rollback": {
+    "baseUrlEnvReady": true,
+    "apiKeyEnvReady": true,
+    "previousConfigSaved": true,
+    "owner": "platform-team"
+  },
+  "notes": [
+    "Example fixture only. Replace with your current provider metadata."
+  ]
+}

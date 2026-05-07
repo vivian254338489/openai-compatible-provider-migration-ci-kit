@@ -1,0 +1,38 @@
+{
+  "providerName": "TKEN-compatible gateway",
+  "baseUrl": "https://www.tken.shop/v1",
+  "sdk": {
+    "baseUrlEnv": "TKEN_BASE_URL",
+    "apiKeyEnv": "TKEN_API_KEY"
+  },
+  "routes": {
+    "models": true,
+    "chatCompletions": true,
+    "responses": false,
+    "embeddings": false,
+    "images": false
+  },
+  "support": {
+    "streaming": true,
+    "jsonMode": true,
+    "structuredOutputs": true,
+    "toolCalls": false,
+    "parallelToolCalls": false
+  },
+  "modelAliases": {
+    "defaultChat": "gpt-compatible-default",
+    "cheapChat": "budget-compatible-chat"
+  },
+  "embedding": {
+    "dimensions": 1024
+  },
+  "rollback": {
+    "baseUrlEnvReady": true,
+    "apiKeyEnvReady": false,
+    "previousConfigSaved": true,
+    "owner": "platform-team"
+  },
+  "notes": [
+    "Example target fixture. Verify current model names, features, pricing, terms, and availability before production use."
+  ]
+}
